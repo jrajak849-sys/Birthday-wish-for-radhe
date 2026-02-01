@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  height: 100vh;
+  overflow: hidden;
+  background: radial-gradient(circle at top, #1a002e, #000);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.glow-bg {
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  background: conic-gradient(#ff00cc, #3333ff, #00ffee, #ff00cc);
+  animation: rotate 12s linear infinite;
+  filter: blur(120px);
+}
+
+@keyframes rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.card {
+  position: relative;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(20px);
+  padding: 25px;
+  width: 90%;
+  max-width: 360px;
+  border-radius: 25px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 0 40px rgba(255,0,204,0.4);
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.neon-text {
+  font-size: 24px;
+  text-shadow: 0 0 10px #ff00cc, 0 0 20px #ff00cc;
+}
+
+.photo {
+  width: 100%;
+  border-radius: 18px;
+  margin: 15px 0;
+  animation: pulse 3s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+.typewriter {
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 2px solid #fff;
+  animation: typing 4s steps(40) forwards, blink .8s infinite;
+}
+
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+button {
+  margin-top: 15px;
+  background: linear-gradient(135deg,#ff00cc,#3333ff);
+  color: white;
+  border: none;
+  padding: 14px 25px;
+  border-radius: 30px;
+  font-size: 16px;
+  box-shadow: 0 0 20px rgba(255,0,204,0.6);
+}
